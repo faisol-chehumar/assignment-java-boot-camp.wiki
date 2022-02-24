@@ -10,7 +10,7 @@
 ***
 
 
-## APIS
+## Commands
 
 ### Login
 `POST /user/login`
