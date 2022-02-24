@@ -1,3 +1,5 @@
+Ref - [Ref - UI Design](https://github.com/up1/course_microservices-3-days/blob/master/slide/01-DESIGN-MICROSERVICE-WORKSHOP.pdf)
+
 1. ผู้ใช้งานทำการ Login ด้วย username: User01, password: pass
 
 2. ผู้ใช้งานเข้ามาที่หน้าค้นหาสินค้า แล้วกรอกคำว่า "Nike" ลงในช่องค้นหา ได้ผลลัพท์เป็นรองเท้า Nike จำนวน 5 รายการ จากสินค้าทั้งหมด 350 รายการ
