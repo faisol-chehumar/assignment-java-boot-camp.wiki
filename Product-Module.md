@@ -102,8 +102,8 @@ keyword  | String |	Y     | NMD           |	                                    
          "shop_location": "กรุงเทพ",
          "rating": {
            "rating_count": [700, 300, 20, 10, 1],
-           "rating_star": 4.8
-         }
+           "rating_star": "4.8"
+         },
          "created_at": "2021-09-16T08:58:01.506Z",
          "updated_at": "2021-09-16T08:58:01.506Z",
          "deleted_at": "2021-09-16T08:58:01.506Z"
