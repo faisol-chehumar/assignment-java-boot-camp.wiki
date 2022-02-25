@@ -5,7 +5,7 @@
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | brand_id         |               | VARCHAR(255)       | UUID of the Brand (refer to brands table).                                         |
 | name             | NN            | VARCHAR(12)        |                                                                                    |
-| product_code     | NN, U         | VARCHAR(255)       | Product code from manufacturer.                                                    |
+| product_number   | NN, U         | VARCHAR(12)       | Product code from manufacturer.                                                    |
 | description      |               | VARCHAR(255)       | Description can be html tag or plain text.                                         |
 | image            |               | VARCHAR(255)       | Url image for product thumbnail.                                                   |
 | shop_location    |               | VARCHAR(255)       |                                                                                    |
@@ -83,24 +83,49 @@ keyword  | String |	Y     | NMD           |	                                    
 {
   "success": true,
   "data": {
-    "products": [
-      "id": "06b48a3d-0a2d-4c25-8ce5-ae6aa3426d73",
-      "name": "รองเท้า NMD",
-      "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png",
-      "price": 999,
-      "price_min": 1000,
-      "price_max": 1000,
-      "percent_discount": 10,
-      "sale_price": 900,
-      "sale_price_min": 1000,
-      "sale_price_max": 1000,
-      "shop_location": "กรุงเทพ",
-      "rating": {
-         "rating_count": [700, 300, 20, 10, 1],
-         "rating_star": 4.8
-       }
+    "id": "40a7089e-f5a7-433d-81b8-6e4c4a2b037d",
+    "name": "รองเท้า NMD",
+    "description": "<p>ชาใสในรูปของชาผลไม้<br />มีกลิ่นพีช เปรี้ยวนิดๆ แช่เย็นดื่มสดชื่น</p>",
+    "product_number": "551021234677",
+    "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png",
+    "images": ["https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png"],
+    "price": 999,
+    "price_min": 999,
+    "price_max": 999,
+    "sale_price": 999,
+    "sale_price_min": 500,
+    "sale_price_max": 999,
+    "percent_discount": 15,
+    "warranty_days": 14,
+    "rating": {
+      "rating_count": [700, 300, 20, 10, 1],
+      "rating_star": 4.8
+    }
+    "attributes": [
+      { 
+        "name": "size"
+        "value": ["sm", "md", "xl"]
+      },
+      { 
+        "name": "color"
+        "value": ["black", "red"]
+      }
     ],
-  }
+    "variants": [
+      {
+        "sku": "NMD-BL-XL",
+        "regular_price": 999,
+        "sale_price": 500,
+        "percent_discount": 15,
+        "unit_in_stock": 10,
+        "attribute_index": [2, 1],
+        "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png"
+      }
+    ],
+    "created_at": "2021-09-16T08:58:01.506Z",
+    "updated_at": "2021-09-16T08:58:01.506Z",
+    "deleted_at": "2021-09-16T08:58:01.506Z",
+ }
 }
 ```
 
