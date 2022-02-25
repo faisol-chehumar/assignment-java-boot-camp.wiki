@@ -16,13 +16,6 @@
 | product_id       | NN, FK        | VARCHAR(255)       | UUID of the Product (refer to products table).                                     |
 | image            | NN            | VARCHAR(255)       | Url Image for product thumbnail.                                                   |
 
-### product_ratings
-| Field              | Constraints | Type               | Description                                                                        |
-|--------------------|-------------|--------------------|------------------------------------------------------------------------------------|
-| product_sku_id     | NN, FK      | VARCHAR(255)       | UUID of the Product sku (refer to product_skus table).                             |
-| order_id           | NN          | VARCHAR(255)       | UUID of the Order (refer to order table).                                          |
-| ratings            | NN          | INT(5)             | Rating min = 0, max = 5                                                            |
-
 ### product_skus
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
@@ -32,6 +25,13 @@
 | regular_price    | NN            | INT(5)             |                                                                                    |
 | sale_price       |               | INT(5)             |                                                                                    |
 | unit_in_stock    | NN            | INT(5)             | Unit of sku in stock. Default 0                                                    |
+
+### product_ratings
+| Field              | Constraints | Type               | Description                                                                        |
+|--------------------|-------------|--------------------|------------------------------------------------------------------------------------|
+| product_sku_id     | NN, FK      | VARCHAR(255)       | UUID of the Product sku (refer to product_skus table).                             |
+| order_id           | NN          | VARCHAR(255)       | UUID of the Order (refer to order table).                                          |
+| ratings            | NN          | INT(5)             | Rating min = 0, max = 5                                                            |
 
 ### product_sku_discounts
 | Field                | Constraints | Type             | Description                                                                        |
