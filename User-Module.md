@@ -32,4 +32,20 @@ password | String |	Y     | pass          |	                                    
 }
 ```
 
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+AUTHENTICATION_FAIL | Username or password incorrect. |                 |
+
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Username or password incorrect.",
+}
+```
+
+***
+
 
