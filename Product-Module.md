@@ -56,7 +56,7 @@
 ### product_attribute_options
 | Field                 | Constraints | Type          | Description                                                                          |
 |-----------------------|-------------|---------------|--------------------------------------------------------------------------------------|
-| product_attributes_id | NN, FK      | VARCHAR(255)  | UUID of the Product Attribute (refer to product_attributes table).                   |
+| product_attribute_id  | NN, FK      | VARCHAR(255)  | UUID of the Product Attribute (refer to product_attributes table).                   |
 | name                  |             | VARCHAR(255)  | Name of attributes options Ex. XXL, XL, MD, SM and XS                                | 
 
 
