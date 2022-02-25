@@ -67,9 +67,9 @@
 ***
 
 
-## Commands
+## Queries
 
-### Login
+### Search product
 `POST /product/search?keyword={keyword}`
 - ใช้สำหรับให้ค้นหาสินค้า
 
