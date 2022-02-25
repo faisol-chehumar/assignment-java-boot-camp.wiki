@@ -5,7 +5,7 @@
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | brand_id         |               | VARCHAR(255)       | UUID of the Brand (refer to brands table).                                         |
 | name             | NN            | VARCHAR(12)        |                                                                                    |
-| product_number   | NN, U         | VARCHAR(12)       | Product code from manufacturer.                                                    |
+| product_number   | NN, U         | VARCHAR(12)        | Product code from manufacturer.                                                    |
 | description      |               | VARCHAR(255)       | Description can be html tag or plain text.                                         |
 | image            |               | VARCHAR(255)       | Url image for product thumbnail.                                                   |
 | shop_location    |               | VARCHAR(255)       |                                                                                    |
@@ -61,7 +61,10 @@
 | name                  |             | VARCHAR(255)  | Name of attributes options Ex. XXL, XL, MD, SM and XS                                | 
 
 
-
+### brands
+| Field            | Constraints   | Type               | Description                                                                        |
+|------------------|---------------|--------------------|------------------------------------------------------------------------------------|
+| name             | NN            | VARCHAR(12)        |                                                                                    |
 
 
 ***
