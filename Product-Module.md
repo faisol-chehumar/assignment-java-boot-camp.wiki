@@ -3,31 +3,30 @@
 ### products
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
-| brand_id         |               | VARCHAR(255)       | UUID of the Brand (refer to brands table).                                         |
+| brand_id         | FK            | VARCHAR(255)       | UUID of the Brand (refer to brands table).                                         |
 | name             | NN            | VARCHAR(12)        |                                                                                    |
 | product_number   | NN, U         | VARCHAR(12)        | Product code from manufacturer.                                                    |
 | description      |               | VARCHAR(255)       | Description can be html tag or plain text.                                         |
-| image            |               | VARCHAR(255)       | Url image for product thumbnail.                                                   |
 | shop_location    |               | VARCHAR(255)       |                                                                                    |
 | warranty_days    | NN            | INTEGER            | Warranty for product in day. Default 0                                             |
 
 ### product_images
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
-| product_id       |               | VARCHAR(255)       | UUID of the Product (refer to products table).                                     |
+| product_id       | NN, FK        | VARCHAR(255)       | UUID of the Product (refer to products table).                                     |
 | image            | NN            | VARCHAR(255)       | Url Image for product thumbnail.                                                   |
 
 ### product_ratings
 | Field              | Constraints | Type               | Description                                                                        |
 |--------------------|-------------|--------------------|------------------------------------------------------------------------------------|
-| product_sku_id     | NN          | VARCHAR(255)       | UUID of the Product sku (refer to product_skus table).                             |
+| product_sku_id     | NN, FK      | VARCHAR(255)       | UUID of the Product sku (refer to product_skus table).                             |
 | order_id           | NN          | VARCHAR(255)       | UUID of the Order (refer to order table).                                          |
 | ratings            | NN          | INT(5)             | Rating min = 0, max = 5                                                            |
 
 ### product_skus
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
-| product_id       |               | VARCHAR(255)       | UUID of the Product (refer to products table).                                     |
+| product_id       | NN, FK        | VARCHAR(255)       | UUID of the Product (refer to products table).                                     |
 | sku              | NN, U         | VARCHAR(255)       | SKU Code use for communicate with supplier.                                        |
 | image            |               | VARCHAR(255)       | Url Image for product thumbnail.                                                   |
 | regular_price    | NN            | INT(5)             |                                                                                    |
@@ -37,7 +36,7 @@
 ### product_sku_discounts
 | Field                | Constraints | Type             | Description                                                                        |
 |----------------------|-------------|------------------|------------------------------------------------------------------------------------|
-| product_sku_id       | NN          | UUID             | UUID of the Product (refer to products table).                                     |
+| product_sku_id       | NN, FK      | UUID             | UUID of the Product (refer to products table).                                     |
 | type                 | NN          | VARCHAR(255)     | UUID of the Product Attribute (refer to product_attributes table).                 |                                                           
 | value                | NN          | INTEGER          | UUID of the Product Attribute (refer to product_attributes table).                 |                                                           
 | start_date           | NN          | DATETIME         | UUID of the Product Attribute (refer to product_attributes table).                 |                                                           
@@ -46,8 +45,8 @@
 ### product_variants
 | Field                | Constraints | Type             | Description                                                                        |
 |----------------------|-------------|------------------|------------------------------------------------------------------------------------|
-| product_sku_id       |             | VARCHAR(255)     | UUID of the Product (refer to products table).                                     |
-| product_attribute_id |             | VARCHAR(255)     | UUID of the Product Attribute (refer to product_attributes table).                 |                                                           
+| product_sku_id       | NN, FK      | VARCHAR(255)     | UUID of the Product (refer to products table).                                     |
+| product_attribute_id | NN, FK      | VARCHAR(255)     | UUID of the Product Attribute (refer to product_attributes table).                 |                                                           
 
 ### product_attributes
 | Field                | Constraints | Type             | Description                                                                        |
@@ -57,7 +56,7 @@
 ### product_attribute_options
 | Field                 | Constraints | Type          | Description                                                                          |
 |-----------------------|-------------|---------------|--------------------------------------------------------------------------------------|
-| product_attributes_id |             | VARCHAR(255)  | UUID of the Product Attribute (refer to product_attributes table).                   |
+| product_attributes_id | NN, FK      | VARCHAR(255)  | UUID of the Product Attribute (refer to product_attributes table).                   |
 | name                  |             | VARCHAR(255)  | Name of attributes options Ex. XXL, XL, MD, SM and XS                                | 
 
 
