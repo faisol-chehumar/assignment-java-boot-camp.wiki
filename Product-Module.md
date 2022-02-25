@@ -31,7 +31,7 @@
 |--------------------|-------------|--------------------|------------------------------------------------------------------------------------|
 | product_sku_id     | NN, FK      | VARCHAR(255)       | UUID of the Product sku (refer to product_skus table).                             |
 | order_id           | NN          | VARCHAR(255)       | UUID of the Order (refer to order table).                                          |
-| ratings            | NN          | INT(5)             | Rating min = 0, max = 5                                                            |
+| rating             | NN          | INT(5)             | Rating min = 0, max = 5                                                            |
 
 ### product_sku_discounts
 | Field                | Constraints | Type             | Description                                                                        |
