@@ -51,7 +51,7 @@
 ### product_attributes
 | Field                | Constraints | Type             | Description                                                                        |
 |----------------------|-------------|------------------|------------------------------------------------------------------------------------|
-| name                 |             | VARCHAR(255)     | Name of attribute Ex. Size, Color Etc.                                             |
+| name                 | NN          | VARCHAR(255)     | Name of attribute Ex. Size, Color Etc.                                             |
 
 ### product_attribute_options
 | Field                 | Constraints | Type          | Description                                                                          |
