@@ -85,6 +85,43 @@ keyword  | String |	Y     | NMD           |	                                    
 {
   "success": true,
   "data": {
+    "total_count": 533,
+    "count": 10,
+    "products": [
+      {
+         "id": "40a7089e-f5a7-433d-81b8-6e4c4a2b037d",
+         "name": "รองเท้า NMD",
+         "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png",
+         "price": 999,
+         "price_min": 999,
+         "price_max": 999,
+         "percent_discount": 15,
+         "sale_price": 999,
+         "sale_price_min": 500,
+         "sale_price_max": 999,
+         "shop_location": "กรุงเทพ",
+         "rating": {
+           "rating_count": [700, 300, 20, 10, 1],
+           "rating_star": 4.8
+         }
+         "created_at": "2021-09-16T08:58:01.506Z",
+         "updated_at": "2021-09-16T08:58:01.506Z",
+         "deleted_at": "2021-09-16T08:58:01.506Z"
+      }
+    ]
+  }
+}
+```
+
+### Get product detail
+`POST /products/{product_id}`
+- ใช้สำหรับดูรายละเอียดสินค้า
+
+**Response Example**
+```json
+{
+  "success": true,
+  "data": {
     "id": "40a7089e-f5a7-433d-81b8-6e4c4a2b037d",
     "name": "รองเท้า NMD",
     "description": "<p>ชาใสในรูปของชาผลไม้<br />มีกลิ่นพีช เปรี้ยวนิดๆ แช่เย็นดื่มสดชื่น</p>",
