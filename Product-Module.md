@@ -9,7 +9,7 @@
 | description      |               | VARCHAR(255)       | Description can be html tag or plain text.                                         |
 | image            |               | VARCHAR(255)       | Url image for product thumbnail.                                                   |
 | shop_location    |               | VARCHAR(255)       |                                                                                    |
-| warranty_days    |               | INTEGER            | Warranty for product in day.                                                       |
+| warranty_days    | NN            | INTEGER            | Warranty for product in day. Default 0                                             |
 
 ### product_images
 | Field            | Constraints   | Type               | Description                                                                        |
