@@ -6,6 +6,12 @@
 | username         | NN, U         | VARCHAR(12)        |                                                                                    |
 | password         | NN            | VARCHAR(255)       | Password must hash before save into persistence.                                   |
 
+### user_basket
+| Field            | Constraints   | Type               | Description                                                                        |
+|------------------|---------------|--------------------|------------------------------------------------------------------------------------|
+| product_sku_id   | NN, U         | VARCHAR(12)        |                                                                                    |
+| quantity         | NN            | VARCHAR(255)       | Quantity of product in basket.                                                     |
+
 
 ***
 
@@ -47,5 +53,36 @@ AUTHENTICATION_FAIL | Username or password incorrect. |                 |
 ```
 
 ***
+
+### Add product item to Basket
+`POST /user/basket/{product_sku_id}`
+- ใช้สำหรับเพิ่มสินค้าลงในตะกร้า
+
+**Request body**
+Name       | Type    | Required  | Value         |	 Rule                          | Description                                         |
+-----------|---------|-----------|---------------|-------------------------------------|-----------------------------------------------------|
+quantity   | integer |	Y        | pass          |	                               |                                                     | 
+
+**Response Example**
+```json
+{
+  "success": true,
+  "data": null
+}
+```
+
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+AUTHENTICATION_FAIL | Username or password incorrect. |                 |
+
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Username or password incorrect.",
+}
+```
 
 
