@@ -156,4 +156,17 @@ keyword  | String |	Y     | NMD           |	                                    
 }
 ```
 
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+PRODUCT_NOT_FOUNDED | Username or password incorrect. |                 |
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Product not found.",
+}
+```
+
 
