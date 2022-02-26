@@ -6,10 +6,15 @@
 | username         | NN, U         | VARCHAR(12)        |                                                                                    |
 | password         | NN            | VARCHAR(255)       | Password must hash before save into persistence.                                   |
 
-### user_basket
+### user_baskets
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | user_id          | NN            | UUID               |                                                                                    |
+
+### user_basket_items
+| Field            | Constraints   | Type               | Description                                                                        |
+|------------------|---------------|--------------------|------------------------------------------------------------------------------------|
+| user_baskets     | NN, FK        | UUID               |                                                                                    |
 | product_sku_id   | NN, FK        | UUID               |                                                                                    |
 | quantity         | NN            | INTEGER            | Quantity of product in basket.                                                     |
 
