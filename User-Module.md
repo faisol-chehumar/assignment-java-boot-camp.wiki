@@ -74,7 +74,9 @@ quantity   | integer |	Y        | pass          |	                              
 **Exception**
 Error Code          | Error Message                   | Description     |
 --------------------|---------------------------------|-----------------|
-AUTHENTICATION_FAIL | Username or password incorrect. |                 |
+UNAUTHORIZATION     | Invalid access token.           |                 |
+NOT_ENOUGH_PRODUCT  | Not enough product.             |                 |
+NOT_FOUND_PRODUCT   | Not found product.              |                 |
 
 
 **Error Example**
