@@ -108,7 +108,7 @@ keyword  | String |	Y     | NMD           |	                                    
 
 ### Get product detail
 `POST /products/{product_id}`
-- ใช้สำหรับดูรายละเอียดสินค้า
+- ใช้สำหรับขอรายละเอียดสินค้า
 
 **Response Example**
 ```json
