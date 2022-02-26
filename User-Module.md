@@ -9,8 +9,9 @@
 ### user_basket
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
-| product_sku_id   | NN, U         | VARCHAR(12)        |                                                                                    |
-| quantity         | NN            | VARCHAR(255)       | Quantity of product in basket.                                                     |
+| user_id          | NN            | UUID               |                                                                                    |
+| product_sku_id   | NN, FK        | UUID               |                                                                                    |
+| quantity         | NN            | INTEGER            | Quantity of product in basket.                                                     |
 
 
 ***
