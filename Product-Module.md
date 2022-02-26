@@ -102,10 +102,7 @@ keyword  | String |	Y     | NMD           |	                                    
          "rating": {
            "rating_count": [700, 300, 20, 10, 1],
            "rating_star": 4.8
-         },
-         "created_at": "2021-09-16T08:58:01.506Z",
-         "updated_at": "2021-09-16T08:58:01.506Z",
-         "deleted_at": "2021-09-16T08:58:01.506Z"
+         }
       }
     ]
   }
@@ -159,10 +156,7 @@ keyword  | String |	Y     | NMD           |	                                    
         "attribute_index": [2, 1],
         "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png"
       }
-    ],
-    "created_at": "2021-09-16T08:58:01.506Z",
-    "updated_at": "2021-09-16T08:58:01.506Z",
-    "deleted_at": "2021-09-16T08:58:01.506Z",
+    ]
  }
 }
 ```
