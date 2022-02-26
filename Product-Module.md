@@ -99,10 +99,7 @@ keyword  | String |	Y     | NMD           |	                                    
          "sale_price_min": 400,
          "sale_price_max": 900,
          "shop_location": "กรุงเทพ",
-         "rating": {
-           "rating_count": [700, 300, 20, 10, 1],
-           "rating_star": 4.8
-         }
+         "rating_star": 4.8
       }
     ]
   }
