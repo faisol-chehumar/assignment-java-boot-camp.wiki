@@ -73,12 +73,31 @@ userId     | string  |	Y        | pass          |	                              
 ```json
 {
   "success": true,
-  "data": [
-    {
-      "product_sku_id": "db1b53cd-1e8a-4bed-bc64-dd3279e7e37c",
-      "quantity": 5,
-    }
-  ]
+  "data": {
+    "sub_total": 1000,
+    "items": [
+      {
+        "product_sku_id": "db1b53cd-1e8a-4bed-bc64-dd3279e7e37c",
+        "sku": "NMD-BL-XL",
+        "quantity": 5,
+        "regular_price": 999,
+        "sale_price": 500,
+        "percent_discount": 15,
+        "attributes": [
+          { 
+            "name": "size",
+            "value": ["sm", "md", "xl"]
+          },
+          { 
+            "name": "color",
+            "value": ["black", "red"]
+          }
+        ],
+        "attribute_index": [2, 1],
+        "image": "https://cdn.foodddthailand.com/vender/Deli-veggies/products/xmKk71WGULRiP1zEb8FuUsaYMozijcRrRNs3.png"
+      }
+    ]
+  }
 }
 ```
 
