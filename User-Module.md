@@ -60,6 +60,44 @@ AUTHENTICATION_FAIL | Username or password incorrect. |                 |
 
 ***
 
+### Get item list in basket
+`GET /user/basket`
+- ใช้สำหรับขอข้อมูลสินค้าที่อยู่ในตะกร้า
+
+**Request body**
+Name       | Type    | Required  | Value         |	 Rule                          | Description                                         |
+-----------|---------|-----------|---------------|-------------------------------------|-----------------------------------------------------|
+userId     | string  |	Y        | pass          |	                               |                                                     | 
+
+**Response Example**
+```json
+{
+  "success": true,
+  "data": [
+    {
+      product_sku_id: "db1b53cd-1e8a-4bed-bc64-dd3279e7e37c",
+      quantity: 5,
+    }
+  ]
+}
+```
+
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+UNAUTHORIZATION     | Invalid access token.           |                 |
+
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Username or password incorrect.",
+}
+```
+
+***
+
 ### Add product item to Basket
 `POST /user/basket/{product_sku_id}`
 - ใช้สำหรับเพิ่มสินค้าลงในตะกร้า
@@ -73,11 +111,7 @@ quantity   | integer |	Y        | pass          |	                              
 ```json
 {
   "success": true,
-  "data": [
-    {
-      id:
-    }
-  ]
+  "data": null
 }
 ```
 
