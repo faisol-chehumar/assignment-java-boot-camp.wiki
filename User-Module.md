@@ -24,13 +24,44 @@
 | user_id          | NN, FK        | UUID               |                                                                                    |
 | firstname        |               | VARCHAR(255)       |                                                                                    |
 | lastname         |               | VARCHAR(255)       |                                                                                    |
-| mobile           |               | VARCHAR(255)       |                                                                                    |
-| email            | U             | VARCHAR(255)       |                                                                                    |
-| address          |               | STRING             |                                                                                    |
-| province         | NN            | STRING             |                                                                                    |
-| district         | NN            | STRING             |                                                                                    |
-| zip_code         | NN            | STRING             |                                                                                    |
+| mobile           | NN            | VARCHAR(255)       |                                                                                    |
+| email            | NN, U         | VARCHAR(255)       |                                                                                    |
+| address          |               | VARCHAR(255)       |                                                                                    |
+| province         | NN            | VARCHAR(255)       |                                                                                    |
+| district         | NN            | VARCHAR(255)       |                                                                                    |
+| zip_code         | NN            | VARCHAR(255)       |                                                                                    |
 
+### user_orders
+| Field                | Constraints   | Type               | Description                                                                    |
+|----------------------|---------------|--------------------|--------------------------------------------------------------------------------|
+| user_id              | UUID          | VARCHAR(255)       |                                                                                |
+| user_address_id      | UUID          | VARCHAR(255)       |                                                                                |
+| invoice_no           | UUID          | VARCHAR(255)       |                                                                                |
+| shipping_method      |               | VARCHAR(255)       | EMS | REGULAR                                                                  |
+| payment_channel      |               | VARCHAR(255)       | CREDIT_CARD | BANK_TRANSFER                                                    |
+| total_items          |               | INTEGER            |                                                                                |
+| sub_total            |               | FLOAT              |                                                                                |
+| discount             |               | INTEGER            |                                                                                |
+| vat                  |               | FLOAT              |                                                                                |
+| shipping_fee         |               | INTEGER            |                                                                                |
+| net_total            |               | FLOAT              |                                                                                |
+
+
+### user_order_items
+| Field                | Constraints   | Type               | Description                                                                    |
+|----------------------|---------------|--------------------|--------------------------------------------------------------------------------|
+| user_order_id        | UUID          | VARCHAR(255)       |                                                                                |
+| product_sku_id       | UUID          | VARCHAR(255)       |                                                                                |
+| quantity             |               | INT                |                                                                                |
+
+### user_orders_transaction
+| Field                | Constraints   | Type               | Description                                                                    |
+|----------------------|---------------|--------------------|--------------------------------------------------------------------------------|
+| ref_number           | UUID          | VARCHAR(255)       |                                                                                |
+| user_id              | UUID          | VARCHAR(255)       |                                                                                |
+| user_order_id        | UUID          | VARCHAR(255)       |                                                                                |
+| status               | NN            | VARCHAR(255)       | PENDING | SUCCESS | FAIL                                                       |
+| expired_date         | NN            | VARCHAR(255)       |                                                                                |
 
 ***
 
