@@ -45,6 +45,7 @@
 | vat                  |               | FLOAT              |                                                                                |
 | shipping_fee         |               | INTEGER            |                                                                                |
 | net_total            |               | FLOAT              |                                                                                |
+| status               |               | FLOAT              | PENDING | PREPARE | DELIVER | SHIPPED                                          |
 
 
 ### user_order_items
