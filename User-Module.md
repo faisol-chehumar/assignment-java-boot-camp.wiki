@@ -163,4 +163,44 @@ NOT_FOUND_PRODUCT   | Not found product.              |                 |
 }
 ```
 
+***
+
+### Get user addresses
+`POST /user/addresses`
+- ใช้สำหรับเพิ่มสินค้าลงในตะกร้า
+
+**Request body**
+Name       | Type    | Required  | Value         |	 Rule                          | Description                                         |
+-----------|---------|-----------|---------------|-------------------------------------|-----------------------------------------------------|
+user_id    | string  |	Y        |               |	                               |                                                     | 
+
+**Response Example**
+```json
+{
+  "success": true,
+  "data": [
+    {
+       "id": "db1b53cd-1e8a-4bed-bc64-dd3279e7e37c",
+       "address": "sdfdsf",
+       "district": "กรุงเทพ",
+       "province": "ล่ดพร้าว",
+       "zip_code": "10722",
+    }
+  ]
+}
+```
+
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+UNAUTHORIZATION     | Invalid access token.           |                 |
+
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Username or password incorrect.",
+}
+```
 
