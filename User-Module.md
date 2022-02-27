@@ -74,7 +74,7 @@ userId     | string  |	Y        | pass          |	                              
 {
   "success": true,
   "data": {
-    "sub_total": 1000,
+    "sub_total": 500,
     "items": [
       {
         "product_sku_id": "db1b53cd-1e8a-4bed-bc64-dd3279e7e37c",
