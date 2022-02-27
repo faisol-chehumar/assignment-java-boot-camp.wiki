@@ -235,3 +235,42 @@ UNAUTHORIZATION     | Invalid access token.           |                 |
 }
 ```
 
+***
+
+### Payment with credit card
+`POST /payment/charge/credit-card`
+- ใช้จ่ายเงินซื้อสินค้า
+
+**Request body**
+Name       | Type    | Required  | Value         |	 Rule                          | Description                                         |
+-----------|---------|-----------|---------------|-------------------------------------|-----------------------------------------------------|
+user_id    | string  |	Y        |               |	                               |                                                     | 
+card_name  | string  |	Y        |               |	                               |                                                     | 
+card_number| string  |	Y        |               |	                               |                                                     | 
+card_cvv   | string  |	Y        |               |	                               |                                                     | 
+coupon_code| string  |	Y        |               |	                               |                                                     | 
+
+**Response Example**
+```json
+{
+  "success": true,
+  "data": {
+    order_id: "sadsdasdsadsad"
+  }
+}
+```
+
+**Exception**
+Error Code          | Error Message                   | Description     |
+--------------------|---------------------------------|-----------------|
+UNAUTHORIZATION     | Invalid access token.           |                 |
+
+
+**Error Example**
+```json
+{
+  "success": false,
+  "error": "Username or password incorrect.",
+}
+```
+
