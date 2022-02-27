@@ -5,6 +5,10 @@
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | username         | NN, U         | VARCHAR(12)        |                                                                                    |
 | password         | NN            | VARCHAR(255)       | Password must hash before save into persistence.                                   |
+| firstname        | NN            | VARCHAR(255)       |                                                                                    |
+| lastname         | NN            | VARCHAR(255)       |                                                                                    |
+| mobile           |               | VARCHAR(255)       |                                                                                    |
+| email            | NN, U         | VARCHAR(255)       |                                                                                    |
 
 ### user_baskets
 | Field            | Constraints   | Type               | Description                                                                        |
@@ -14,9 +18,18 @@
 ### user_basket_items
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
-| user_baskets     | NN, FK        | UUID               |                                                                                    |
+| user_basket_id   | NN, FK        | UUID               |                                                                                    |
 | product_sku_id   | NN, FK        | UUID               |                                                                                    |
 | quantity         | NN            | INTEGER            | Quantity of product in basket.                                                     |
+
+### user_addresses
+| Field            | Constraints   | Type               | Description                                                                        |
+|------------------|---------------|--------------------|------------------------------------------------------------------------------------|
+| user_id          | NN, FK        | UUID               |                                                                                    |
+| address          |               | STRING             |                                                                                    |
+| province         | NN            | STRING             |                                                                                    |
+| district         | NN            | STRING             |                                                                                    |
+| zip_code         | NN            | STRING             |                                                                                    |
 
 
 ***
