@@ -167,7 +167,7 @@ NOT_FOUND_PRODUCT   | Not found product.              |                 |
 
 ### Get user addresses
 `POST /user/addresses`
-- ใช้สำหรับเพิ่มสินค้าลงในตะกร้า
+- ใช้สำหรับขอข้อมูลที่อยู่ลูกค้า
 
 **Request body**
 Name       | Type    | Required  | Value         |	 Rule                          | Description                                         |
