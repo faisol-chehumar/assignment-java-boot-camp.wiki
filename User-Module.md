@@ -35,7 +35,7 @@
 | Field                | Constraints   | Type               | Description                                                                    |
 |----------------------|---------------|--------------------|--------------------------------------------------------------------------------|
 | user_id              | UUID          | VARCHAR(255)       |                                                                                |
-| user_address_id      | UUID          | VARCHAR(255)       |                                                                                |
+| shipping_address_id  | UUID          | VARCHAR(255)       |                                                                                |
 | invoice_no           | UUID          | VARCHAR(255)       |                                                                                |
 | shipping_method      |               | VARCHAR(255)       | EMS | REGULAR                                                                  |
 | payment_channel      |               | VARCHAR(255)       | CREDIT_CARD | BANK_TRANSFER                                                    |
