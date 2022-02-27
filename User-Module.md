@@ -5,10 +5,10 @@
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | username         | NN, U         | VARCHAR(12)        |                                                                                    |
 | password         | NN            | VARCHAR(255)       | Password must hash before save into persistence.                                   |
-| firstname        | NN            | VARCHAR(255)       |                                                                                    |
-| lastname         | NN            | VARCHAR(255)       |                                                                                    |
+| firstname        |               | VARCHAR(255)       |                                                                                    |
+| lastname         |               | VARCHAR(255)       |                                                                                    |
 | mobile           |               | VARCHAR(255)       |                                                                                    |
-| email            | NN, U         | VARCHAR(255)       |                                                                                    |
+| email            | U             | VARCHAR(255)       |                                                                                    |
 
 ### user_baskets
 | Field            | Constraints   | Type               | Description                                                                        |
