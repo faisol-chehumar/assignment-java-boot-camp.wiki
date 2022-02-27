@@ -5,10 +5,6 @@
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | username         | NN, U         | VARCHAR(12)        |                                                                                    |
 | password         | NN            | VARCHAR(255)       | Password must hash before save into persistence.                                   |
-| firstname        |               | VARCHAR(255)       |                                                                                    |
-| lastname         |               | VARCHAR(255)       |                                                                                    |
-| mobile           |               | VARCHAR(255)       |                                                                                    |
-| email            | U             | VARCHAR(255)       |                                                                                    |
 
 ### user_baskets
 | Field            | Constraints   | Type               | Description                                                                        |
@@ -26,6 +22,10 @@
 | Field            | Constraints   | Type               | Description                                                                        |
 |------------------|---------------|--------------------|------------------------------------------------------------------------------------|
 | user_id          | NN, FK        | UUID               |                                                                                    |
+| firstname        |               | VARCHAR(255)       |                                                                                    |
+| lastname         |               | VARCHAR(255)       |                                                                                    |
+| mobile           |               | VARCHAR(255)       |                                                                                    |
+| email            | U             | VARCHAR(255)       |                                                                                    |
 | address          |               | STRING             |                                                                                    |
 | province         | NN            | STRING             |                                                                                    |
 | district         | NN            | STRING             |                                                                                    |
